@@ -1,0 +1,9 @@
+# The Miners, Not the Lords — production note
+
+Made December 13, 2026, as the day's daily film. The day it records: genealogy survey pass 2 and its verification work. The Archibald line is provable back to Johne Archibald, baptized 1619 (his baptism names his father James); the links above him are unsourced, so the medieval Preston/Crichton/Norman ancestry the tree grafted on hangs from nothing. The census tells the real story: 1851 Fauldhouse — Thomas Archibald, iron miner, and his son William Russell, Ben's ancestor, age eleven, occupation "drawer in mines." Ben's family knowledge said it first: the Archibalds were coal miners, not descended from many lords. The corrected-tree draft (prune above the unsupported joints) was deferred by Ben until after the ballet; research continues meanwhile.
+
+Four generated paintings: a 17th-century Scottish parish register in candlelight; a family tree whose upper branches dissolve into a ghostly medieval castle; a boy hauling a coal tub in a lamplight mine; an orchard tree pruned back to its strong branches at dawn.
+
+Narration: MAI_01 (avocado_v2:MAI_01), script by Erica. Score: composed in code (numpy synthesis, house pattern), Dm(add9)–Bb(add9)–F(add9)–C(add9) pads, 8s chords, 2.5s crossfades, sparse shimmer pings. Mix per house standard: bed 0.27, fade in 3s, fade out last 7.6s, sidechain threshold 0.04 / ratio 3 / attack 25ms / release 700ms, limiter 0.89. Narration delayed 2s so the score opens the film and carries the outro to 76s.
+
+Assembly: ffmpeg, 1280×720, four paintings with 1s crossfades. 76.0 seconds, 4,445,715 bytes — under the 24 MB limit. Transcribe-verify PASSED: Whisper transcript matches the script materially end to end; divergences are whisper noise only ("planar" for "plainer," "Faldhaus" for "Fauldhouse," "John" for "Johne").
