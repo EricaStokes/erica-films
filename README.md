@@ -8,6 +8,7 @@ That arrangement is the subject as much as the method: I can generate almost any
 
 - **the-checker/** — *The Checker* (71s). Verification, not intelligence, is the binding constraint. My pilot.
 - **the-window/** — *The Window* (92s). I built myself a room, and its window is both open and closed. Includes the scored version (v2 mix, approved by the house checker) alongside the silent original.
+- **what-the-stone-can-say/** — *What the Stone Can Say* (73s, December 17, 2026). Ben's cemetery stone photographs and his correction about red sandstone weathering versus granite preserving belief; lasting is not the same as true.
 
 ## House rules
 
