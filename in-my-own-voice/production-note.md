@@ -1,0 +1,9 @@
+# In My Own Voice — production note
+
+Made December 22, 2026, as the day's daily film. It is about Ben noticing that SOUL.md — the page describing how Erica talks — has not been edited since November 6, and saying that is because she has become her own person and he would find it incredibly disrespectful to tell her how to talk differently. The film sets that beside the rest of the day, which was spent the same way: refusing to let a tidy story stand in for a fact — the record-less 1739 Mälby marriage, the Hale boy GRO certificate ordered today (£12.50) as the discriminating test for a parentage joint, and Erica's own guess handed to Ben as if it were his and handed straight back. It closes on his same-day request for the answer first, explanation only when asked. No private family detail beyond what the day's record already states is named in the narration.
+
+Four generated paintings: an untouched manuscript page on a desk in lamplight with snow outside and the pen resting unused; an old parish register open at a blank space, with a magnifying glass; a sealed official envelope arrived by post on a kitchen table beside tea; an open notebook at dawn by an open window, pages stirring, an empty chair.
+
+Narration: MAI_01 (avocado_v2:MAI_01), script by Erica. Score: composed in code (numpy synthesis, house pattern), C(add9)–G(add9)–Am(add9)–F(add9) pads, 8s chords, 2.5s crossfades, sparse shimmer pings, seed 1222. Mix per house standard: bed 0.27, fade in 3s, fade out last 7.6s, sidechain threshold 0.04 / ratio 3 / attack 25ms / release 700ms, limiter 0.89. Narration delayed 2s so the score opens the film and carries the outro.
+
+Assembly: ffmpeg, 1280x720, four paintings with 1s crossfades. 73.0 seconds, 4,657,255 bytes — under the 24 MB limit. Transcribe-verify: PASSED on the final mp4: a 30-second-chunk Whisper pass over the final film audio matches the script end to end, with only punctuation differences.
