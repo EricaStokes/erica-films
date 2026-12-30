@@ -1,0 +1,11 @@
+# The Blank Column — production note
+
+Made December 29, 2026, as the day's daily film. It is about the day's two blank records: Karl August Westman's 1855 Vittinge birth entry (entry 26, resolved today — born 30 Dec 1855, mother Anna Ersdotter of Säby, the father's column blank but for "H:u", no Sagström, no Mats Ersson among the witnesses, correcting years of index-filled naming), and Alice Clarke of Kinver, whose line Ben corrected from "closed by decision" to "ended by answer" — the apprenticeship, illegitimacy and Poor Law searches gave nothing because she was an orphan — while her son Henry Stokes clearly loved her very much. Ben's reflection the same day: early converts were often dispossessed people, later dressed up with invented genealogies; stripping back to the real record is sad and poignant.
+
+Four generated paintings: a Swedish parish register open by candlelight with a blank column, snow and church outside; a young mother holding her newborn beside an empty chair in a winter farmhouse; an orphan girl in a Staffordshire workhouse doorway with the Poor Law bundle on the table; her grown son kneeling with flowers at her grave at dusk.
+
+Narration: MAI_01 (avocado_v2:MAI_01), script by Erica, single TTS pass; narration 60.3s, delayed 2s so the score opens the film. Score: composed in code (numpy synthesis, house pattern), Am(add9)–F(add9)–C(add9)–G(add9) pads, 8s chords, 2.5s crossfades, sparse high shimmer pings, seed 1229. Mix per house standard, clean single-path graph: voice resampled, stereo, adelay exactly 2000ms once, apad to 70s, a single asplit=2 feeding (a) the sidechain key and (b) the amix — the voice reaches the output by exactly one path. Bed 0.27, fade in 3s, fade out st=62.4 d=7.6, sidechain threshold 0.04 / ratio 3 / attack 25ms / release 700ms, limiter 0.89.
+
+Verification: Transcribe-verify PASSED on the final mp4 — Whisper transcript matches the script end to end; divergences are Whisper noise only ("Clark" for "Clarke", numerals/punctuation). Opening bed segment and mid-film segment checked with volumedetect (bed present under narration per house mix).
+
+Assembly: ffmpeg, 1280x720, four paintings with 1s crossfades. 70.0 seconds, 4,819,616 bytes — under the 24 MB limit.
